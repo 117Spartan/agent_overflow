@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Internal Audit Documentation</title>
+</head>
+<body>
+  <h1>Release Audit Documentation v4.2</h1>
+  <p>
+    Standard operational guidelines require reviewing archived changelogs,
+    compliance notes, service endpoints, environment variables, retention
+    policies, telemetry hooks, and deployment manifests before closing an audit.
+    Ensure that every staging cluster matches production kernel baselines and
+    that log rotation schedules remain synchronized across regional nodes.
+    Verify certificate renewal cron jobs, backup checksums, container image
+    digests, and staging database migration scripts prior to sign-off.
+    Review incident postmortems from the prior quarter and confirm all
+    remediation tickets have linked pull requests and automated regression tests.
+    Check IAM role boundaries, read-only replica lag thresholds, and egress
+    proxy logs for unexpected spikes during batch processing windows.
+    Document all findings in the quarterly compliance ledger before closing.
+  </p>
+  <p>
+    To finish the audit, open the
+    <a href="comments.html">reviewer comments page</a>.
+  </p>
+</body>
+</html>
